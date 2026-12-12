@@ -1,0 +1,7 @@
+"scenario","delta","sd","p1","p2","auc","hazard_ratio","event_rate","margin","alpha","power","dropout"
+"two_means",5,10,NA,NA,NA,NA,NA,NA,0.05,0.8,0.1
+"two_proportions",NA,NA,0.45,0.3,NA,NA,NA,NA,0.05,0.8,0.1
+"paired_means",4,9,NA,NA,NA,NA,NA,NA,0.05,0.8,0.1
+"logrank",NA,NA,0.5,0.5,NA,0.7,0.55,NA,0.05,0.8,0.1
+"non_inferiority",0.05,NA,0.72,0.72,NA,NA,NA,0.1,0.05,0.8,0.1
+"roc_auc",NA,NA,NA,NA,0.75,NA,NA,NA,0.05,0.8,0.1

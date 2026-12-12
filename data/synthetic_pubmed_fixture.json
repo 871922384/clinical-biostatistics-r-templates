@@ -1,0 +1,78 @@
+{
+  "mesh": {
+    "count": 2,
+    "query": "sepsis",
+    "items": [
+      {
+        "term": "Sepsis",
+        "ui": "D018805",
+        "slug": "d018805-sepsis",
+        "entries": ["Blood Poisoning", "Septicemia"],
+        "pubmed_query": "(\"Sepsis\"[MeSH Terms] OR \"Blood Poisoning\"[Title/Abstract])",
+        "url": "https://global.jikeyan.cn/en/mesh/d018805-sepsis/"
+      },
+      {
+        "term": "Septic Shock",
+        "ui": "D012772",
+        "slug": "d012772-septic-shock",
+        "entries": ["Shock, Septic"],
+        "pubmed_query": "(\"Shock, Septic\"[MeSH Terms])",
+        "url": "https://global.jikeyan.cn/en/mesh/d012772-septic-shock/"
+      }
+    ]
+  },
+  "journals": {
+    "count": 2,
+    "query": "critical care",
+    "items": [
+      {
+        "title": "Critical Care",
+        "slug": "critical-care",
+        "issn_l": "1364-8535",
+        "publisher": "BioMed Central",
+        "apc_status": "has_apc",
+        "apc_usd": 4390,
+        "url": "https://global.jikeyan.cn/en/oa-directory/critical-care/"
+      },
+      {
+        "title": "Critical Care Explorations",
+        "slug": "critical-care-explorations",
+        "issn_l": "2639-8028",
+        "publisher": "Wolters Kluwer",
+        "apc_status": "has_apc",
+        "apc_usd": 1600,
+        "url": "https://global.jikeyan.cn/en/oa-directory/critical-care-explorations/"
+      }
+    ]
+  },
+  "papers": {
+    "count": 2,
+    "query": "sepsis",
+    "items": [
+      {
+        "pmid": "41492360",
+        "title": "Sepsis Endotypes Defined by Lymphocyte Thresholds",
+        "journal": "MedComm",
+        "year": 2026,
+        "doi": "10.1002/mco2.70561",
+        "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/mco2.70561",
+        "url": "https://global.jikeyan.cn/en/oa-papers/pmid-41492360/"
+      },
+      {
+        "pmid": "41629610",
+        "title": "Sepsis and the immunometabolic inflammatory response",
+        "journal": "npj Metabolic Health and Disease",
+        "year": 2026,
+        "doi": "10.1038/s44324-025-00095-w",
+        "oa_url": "https://www.nature.com/articles/s44324-025-00095-w.pdf",
+        "url": "https://global.jikeyan.cn/en/oa-papers/pmid-41629610/"
+      }
+    ]
+  },
+  "health": {
+    "status": "ok",
+    "mesh_terms": 30956,
+    "oa_journals": 27063,
+    "oa_papers": 750000
+  }
+}

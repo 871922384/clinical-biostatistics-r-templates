@@ -1,0 +1,7 @@
+"outcome","measure","effect","ci_low","ci_high","assumed_control_risk"
+"Mortality","OR",0.72,0.55,0.94,0.2
+"Mortality","RR",0.8,0.66,0.97,0.2
+"Mortality","HR",0.75,0.6,0.94,0.2
+"Response","OR",1.35,1.08,1.69,0.3
+"Response","RR",1.22,1.05,1.42,0.3
+"Response","HR",1.28,1.06,1.55,0.3

@@ -1,0 +1,55 @@
+---
+title: "Clinical biostatistics report"
+subtitle: "Synthetic demonstration report"
+author: "clinical-biostatistics-r-templates contributors"
+date: today
+format:
+  html:
+    toc: true
+    code-fold: true
+  pdf:
+    documentclass: article
+execute:
+  echo: true
+  warning: false
+  message: false
+---
+
+## Scope
+
+This is a teaching template. Every number below comes from a committed
+synthetic demonstration dataset. It is not a clinical decision tool.
+
+## Table 1
+
+```{r}
+source("scripts/02_table1_baseline.R")
+d <- read.csv("data/synthetic_table1.csv", stringsAsFactors = FALSE)
+d$group <- factor(d$group, levels = c("Control", "Treatment"))
+tab <- build_table1(d)
+knitr::kable(tab, digits = 3, caption = "Baseline characteristics")
+```
+
+## Survival
+
+```{r}
+source("scripts/04_survival_km_logrank_rmst.R")
+s <- read.csv("data/synthetic_survival.csv", stringsAsFactors = FALSE)
+fit <- run_survival(s, tau = 48)
+fit$logrank$p_value
+fit$rmst
+```
+
+## Regression
+
+```{r}
+source("scripts/03_regression_table2.R")
+r <- read.csv("data/synthetic_regression.csv", stringsAsFactors = FALSE)
+reg <- run_regression(r)
+reg$logistic
+```
+
+## Reproducibility note
+
+The analysis files are versioned; the datasets are fixed CSV files. Re-running
+this document does not regenerate random data.

@@ -1,0 +1,33 @@
+# R session and build artefacts
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+renv/library/
+renv/local/
+renv/staging/
+renv/python/
+packrat/lib*/
+packrat/src/
+
+# Rendered outputs
+outputs/
+*.html
+*.pdf
+*.docx
+*.tex
+_freeze/
+_site/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# Local environment
+.env
+.env.*
+!.env.example

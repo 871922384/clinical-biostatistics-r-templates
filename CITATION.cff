@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use these templates in teaching, methods work or software, please cite this repository."
+title: "clinical-biostatistics-r-templates: reproducible R scripts for clinical biostatistics"
+abstract: >-
+  Sixteen self-contained R 4.x scripts covering sample size and power, Table 1
+  baselines, Table 2 regression, Kaplan-Meier and RMST survival, competing-risk
+  cumulative incidence, diagnostic accuracy and decision curves, fixed and
+  random-effects meta-analysis, network meta-analysis, propensity-score
+  balance, agreement and reliability, Rubin's rules, multiple testing and
+  group-sequential boundaries, GRADE absolute effects, randomized-trial audit,
+  a base-R public-API client and PRISMA 2020 conservation checks. Every script
+  reads a committed synthetic demonstration dataset and runs without any
+  third-party package; a base-R suite verifies all numeric assertions.
+authors:
+  - family-names: "clinical-biostatistics-r-templates contributors"
+    given-names: ""
+version: "1.0.0"
+date-released: "2026-12-12"
+license: MIT
+repository-code: "https://github.com/871922384/clinical-biostatistics-r-templates"
+url: "https://github.com/871922384/clinical-biostatistics-r-templates"
+homepage: "https://global.jikeyan.cn/en/"
+keywords:
+  - clinical biostatistics
+  - R
+  - reproducible research
+  - sample size
+  - Table 1
+  - survival analysis
+  - competing risks
+  - meta-analysis
+  - network meta-analysis
+  - propensity score
+  - agreement
+  - Rubin's rules
+  - multiple testing
+  - GRADE
+  - PRISMA 2020
+  - synthetic data
