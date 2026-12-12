@@ -180,7 +180,7 @@ ok("16 included = 140", d$n[d$stage == "studies_included"] == 140)
 ## Compliance and repository hygiene ---------------------------------------
 files <- list.files(".", recursive = TRUE, full.names = TRUE, all.files = TRUE)
 files <- files[!grepl("(^|/)\\.git(/|$)", files)]
-text_files <- files[grepl("\\.(R|md|cff|yml|yaml|json|csv|txt)$", files, ignore.case = TRUE) |
+text_files <- files[grepl("\\.(R|md|cff|yml|yaml|json|csv|txt|qmd|Rproj)$", files, ignore.case = TRUE) |
                       basename(files) %in% c("LICENSE", ".gitignore")]
 read_text <- function(f) paste(readLines(f, warn = FALSE, encoding = "UTF-8"), collapse = "\n")
 corpus <- vapply(text_files, read_text, "")
